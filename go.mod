@@ -3,7 +3,7 @@ module github.com/hyperledger/fabric-x-migrate
 go 1.27.3
 
 require (
-	github.com/hyperledger/fabric-lib-go v1.1.5
+	github.com/hyperledger/fabric-lib-go v1.1.6
 	github.com/hyperledger/fabric-protos-go-apiv2 v0.3.7
 	github.com/hyperledger/fabric-x-committer v1.0.7
 	github.com/hyperledger/fabric-x-common v0.2.12
